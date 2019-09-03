@@ -1,48 +1,67 @@
 ```js
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        username: "Guest",
+        email: "guest@email.com"
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        username: "Jonathan",
+        email: "jrl@email.com:"
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: "koolKid16",
+        email: "kooKid@email.com"
       }
     },
-    users: {
+    videos: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        title: "Avengers",
+        video_url: "avengers-clip.com",
+        length (in minutes): 10,       
+        category: superheroes, mission-possible,
+        overview: "An awesome movie where a team of superheroes save the day!",
+        thumbnail_pic: "images/avengers-pic",
+        type: "video"
+      },
+      11: {
+        id: 12,
+        title: "Avengers",
+        video_url: "avengers-clip.com",
+        length (in minutes): 1,       
+        category: superheroes, mission-possible,
+        overview: "An awesome movie where a team of superheroes save the day!",
+        thumbnail_pic: null,
+        type: "preview"
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        title: "Emperor's New Groove",
+        video_url: "throw-back-movie.com",
+        length (in minutes): 130,
+        category: laughs, throw-back,
+        overview: "A selfish emperor gets turned into a llama and makes some friends",
+        thumbnail_pic: "images/llama-pic",
+        type: "video"
       }
     },
-    chirpLikes: {
+    my_list: {
       10: {
-        likerId: 11,
-        chirpId: 1,
+        profile_id: 1,
+        video_id: 25,
       },
       11: {
-        likerId: 25,
-        chirpId: 1,
+        profile_id: 2,
+        video_id: 11,
       },
       12: {
-        likerId: 25,
-        chirpId: 3,
+        profile_id: 1,
+        video_id: 11,
       },
     }
   },
