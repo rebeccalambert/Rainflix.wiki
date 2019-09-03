@@ -28,7 +28,7 @@
 
 * index on title
 * video_url, unique: true
-* index on category
+* index on category; category is either: preview or video
 
 ## **`my_list`**
 
