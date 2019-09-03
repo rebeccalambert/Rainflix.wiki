@@ -18,7 +18,7 @@
 | column name   | data type | details               |
 |---------------|:---------:|-----------------------|
 | id            |  integer  | not null, primary key |
-| name          | string    | not null, indexed     |
+| title         | string    | not null, indexed     |
 | video_url     | string    | not null, unique      |
 | length        | integer   | not null              |
 | category      | string    | not null, indexed     |
@@ -26,7 +26,7 @@
 | thumbnail_pic | string    | not null              |
 | type          | string    | not null              |
 
-* index on name
+* index on title
 * video_url, unique: true
 * index on category
 
