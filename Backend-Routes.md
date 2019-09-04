@@ -11,8 +11,8 @@
 
 ### `videos`
 * `GET /api/videos` - returns videos
-* `GET /api/videos/:id` - returns video
+* `GET /api/videos/:id` - returns a video
 
 ### `mylist`
-* `POST /api/videos/:video_id/mylist` - Adds video into MyList
-* `DELETE /api/videos/:video_id/mylist`- Removes video from MyList
+* `POST /api/videos/:video_id/mylist` - Adds a video into MyList
+* `DELETE /api/videos/:video_id/mylist`- Removes a video from MyList
