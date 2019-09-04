@@ -3,15 +3,15 @@
 
 ## API Endpoints
 ### `users`
-* `POST /api/users` - sign up
+* `POST /api/users` - Sign up
 
 ### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
+* `POST /api/session` - Log in
+* `DELETE /api/session` - Log out
 
 ### `videos`
-* `GET /api/videos` - returns videos
-* `GET /api/videos/:id` - returns a video
+* `GET /api/videos` - Gets videos for VideoIndex
+* `GET /api/videos/:id` - Gets a video
 
 ### `mylist`
 * `POST /api/videos/:video_id/mylist` - Adds a video into MyList
