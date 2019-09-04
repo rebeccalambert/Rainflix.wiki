@@ -9,6 +9,8 @@
 | `email`          | string    | not null, indexed, unique |
 | `password_digest`| string    | not null                  |
 | `session_token`  | string    | not null, indexed, unique |
+| `created_at`     | datetime  | not null                  |
+| `updated_at`     | datetime  | not null                  |
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
@@ -20,27 +22,30 @@
 |----------------|:---------:|-----------------------|
 | `id`           | integer   | not null, primary key |
 | `title`        | string    | not null, indexed     |
-| `video_url`    | string    | not null, unique      |
+| `video_url`    | string    | not null              |
 | `length`       | integer   | not null              |
 | `category`     | string    | not null, indexed     |
 | `overview`     | string    | not null              |
 | `thumbnail_pic`| string    | not null              |
-| `type`         | string    | not null              |
+| `preview_url`  | string    | not null              |
+| `created_at`   | datetime  | not null              |
+| `updated_at`   | datetime  | not null              |
 
 * index on `title`
-* `video_url, unique: true`
-* index on `category`; category is either: preview or video
-* `has_many` saved
+* index on `category`
+* `has_many` saved by user 
 
 ## **`my_list`**
 
-| column name | data type | details               |
-|-------------|:---------:|-----------------------|
-| `id`        |  integer  | not null, primary key |
-| `profile_id`|  integer  | not null, indexed     |
-| `video_id`  |  integer  | not null, indexed     |
+| column name | data type | details                        |
+|-------------|:---------:|--------------------------------|
+| `id`        |  integer  | not null, primary key          |
+| `profile_id`|  integer  | not null, foreign key, indexed |
+| `video_id`  |  integer  | not null, foreign key, indexed |
 
-* index on `profile_id` (users)
-* index on `video_id` (videos)
+* `profile_id` references `users`
+* index on `profile_id`
+* `video_id` references `videos`
+* index on `video_id` 
 * `belongs_to` user 
 * `belongs_to` video
