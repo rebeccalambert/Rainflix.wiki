@@ -43,6 +43,8 @@
 | `id`        |  integer  | not null, primary key          |
 | `profile_id`|  integer  | not null, foreign key, indexed |
 | `video_id`  |  integer  | not null, foreign key, indexed |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
 
 * `profile_id` references `users`
 * index on `profile_id`
