@@ -26,18 +26,18 @@
         length (in minutes): 10,       
         category: superheroes, mission-possible,
         overview: "An awesome movie where a team of superheroes save the day!",
-        thumbnailPic: "images/avengers-pic",
-        type: "video"
+        thumbnailURL: "images/avengers-pic",
+        previewURL: "preview-avengers-clip.com"
       },
       11: {
         id: 12,
-        title: "Avengers",
-        videoURL: "avengers-clip.com",
-        length (in minutes): 1,       
-        category: superheroes, mission-possible,
-        overview: "An awesome movie where a team of superheroes save the day!",
-        thumbnailPic: null,
-        type: "preview"
+        title: "Schindler's List",
+        videoURL: "schindler-vid.com",
+        length (in minutes): 25,       
+        category: history, mission-possible,
+        overview: "The true story of a businessman in Kraków during the Holocaust era.",
+        thumbnailPic: "images/schindlers-list-pic",
+        previewURL: "schindler-clip.com"
       },
       25: {
         id: 25,
@@ -47,7 +47,7 @@
         category: laughs, throw-back,
         overview: "A selfish emperor gets turned into a llama and makes some friends",
         thumbnailPic: "images/llama-pic",
-        type: "video"
+        previewURL: "groove-clip.com"
       }
     },
     my_list: {
