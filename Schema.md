@@ -34,6 +34,7 @@
 * index on `title`
 * index on `category`
 * `has_many` saved by user 
+* `length` in minutes
 
 ## **`my_list`**
 
