@@ -5,9 +5,8 @@ RainFlix, a Netflix clone, is an internet application that streams videos organi
 Visit RainFlix here! (placeholder)
 
 # RainFlix Design Docs
-[MVP List](./MVP-List)
-* MVP List
-* Schema
-* Sample State
+* [MVP List](./MVP-List)
+* [Schema](./Schema)
+* [Sample State](./Sample-State)
 * Frontend Routes and Components
 * Backend Routes
