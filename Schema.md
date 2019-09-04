@@ -26,7 +26,7 @@
 | `length`       | integer   | not null              |
 | `category`     | string    | not null, indexed     |
 | `overview`     | string    | not null              |
-| `thumbnail_pic`| string    | not null              |
+| `thumbnail_url`| string    | not null              |
 | `preview_url`  | string    | not null              |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
