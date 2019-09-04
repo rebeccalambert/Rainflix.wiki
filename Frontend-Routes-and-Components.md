@@ -16,7 +16,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/home`
   * `VideoIndex`
 * `/home/:videoId`
-  * `VideoIndexItem` (show page)
+  * `VideoShowPage`
 * `/users/:userId/my-list`
   * User's saved `VideoIndex`
 
