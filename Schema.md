@@ -28,6 +28,8 @@
 | `overview`     | string    | not null              |
 | `thumbnail_url`| string    | not null              |
 | `rating`       | string    | not null              |
+| `year`         | string    | not null              |
+| `starring`     | string    | not null              |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
