@@ -10,9 +10,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/`
   * `Splash`
 * `/login`
-  * `SessionForm`
+  * `LoginForm`
 * `/signup`
-  * `SessionForm`
+  * `SignupForm`
 * `/home`
   * `VideoIndex`
 * `search/:query`
