@@ -23,8 +23,8 @@
 | `title`        | string    | not null, indexed     |
 | `video_url`    | string    | not null              |
 | `length`       | integer   | not null              |
-| `category`     | string    | not null, indexed     |
-| `overview`     | string    | not null              |
+| `category`     | text      | not null, indexed     |
+| `overview`     | text      | not null              |
 | `thumbnail_url`| string    | not null              |
 | `rating`       | string    | not null              |
 | `year`         | string    | not null              |
@@ -34,6 +34,7 @@
 
 * index on `title`
 * index on `category`
+* `category` is a string of all relevant tags
 * `has_many` saved by user 
 * `length` in minutes
 
@@ -44,8 +45,8 @@
 | `id`        |  integer  | not null, primary key          |
 | `profile_id`|  integer  | not null, foreign key, indexed |
 | `video_id`  |  integer  | not null, foreign key, indexed |
-| `created_at`| datetime  | not null                       |
-| `updated_at`| datetime  | not null                       |
+| `created_at`|  datetime | not null                       |
+| `updated_at`|  datetime | not null                       |
 
 * `profile_id` references `users`
 * index on `profile_id`
