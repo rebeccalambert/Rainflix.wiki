@@ -6,7 +6,6 @@ RainFlix, a Netflix clone, is an internet application that allows users to strea
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (viewing and saving videos)
 ### 3. Display videos (2 days)
-* Add seed data
 * Logged in users can view videos
 * Hovering over the videos display icon expands the window and shows a clip from the video
 ### 4. Organize videos by category/feel. (2 days)
