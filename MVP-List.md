@@ -1,7 +1,7 @@
 RainFlix, a Netflix clone, is an internet application that allows users to streams videos organized by category, and save videos into a MyList.
 
-### 1. Hosting on Heroku 
-### 2. New account and guest/demo - creation, login, logout (3 days)
+### 1. Hosting on Heroku (.5 days)
+### 2. New account and guest/demo - creation, login, logout (2.5 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (viewing and saving videos)
