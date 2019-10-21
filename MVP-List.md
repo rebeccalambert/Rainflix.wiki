@@ -17,5 +17,5 @@ RainFlix, a Netflix clone, is an internet application that allows users to strea
 
 
 ## Future features
-* Search for videos by category
-  * Logged in users can search for videos through category tags
+* Search for videos by title
+  * Logged in users can search for videos by title
