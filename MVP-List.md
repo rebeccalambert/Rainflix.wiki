@@ -14,7 +14,8 @@ RainFlix, a Netflix clone, is an internet application that allows users to strea
 ### 5. MyList to save videos (CRUD) (1 day)
 * Logged in users can view the list of videos in MyList
 * Logged in users can save or remove videos in MyList 
-### 6. Search for videos by category (2 days)
-* Logged in users can search for videos through category tags
-### 7. Production ReadMe (1 day)
 
+
+## Future features
+* Search for videos by category
+  * Logged in users can search for videos through category tags
